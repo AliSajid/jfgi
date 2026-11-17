@@ -35,6 +35,7 @@ ltex.*
 
 # Ignore the test results directory from playwright
 test-results/
+playwright-report/
 
 # Sentry Config File
 .env.sentry-build-plugin
