@@ -1,0 +1,42 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Image > matches snapshot 1`] = `
+<div>
+  <div
+    class="mx-auto h-full flex-row justify-center object-center"
+  >
+    <div
+      class="carousel carousel-vertical mx-auto"
+    >
+      <picture>
+        <source
+          sizes="min(1280px, 40vw)"
+          srcset="/@imagetools/70e3f0a3a252d9cdbcfc0367069bd47865d0e003 464w, /@imagetools/2d01de18992b4fe016ebbc72386c7aa7b3423061 927w"
+          type="image/avif"
+        />
+        <source
+          sizes="min(1280px, 40vw)"
+          srcset="/@imagetools/8fda2463fe851763693828cd432bf42ccf924b0a 464w, /@imagetools/4a6ee3c57dd8e8ccdce29e449f31d83c120f5c60 927w"
+          type="image/webp"
+        />
+        <source
+          sizes="min(1280px, 40vw)"
+          srcset="/@imagetools/c251edacefbd9ff72fe4b0e469f645fdfdb1de85 464w, /@imagetools/e94e957016061f4ad35eea4fc5dd0f7eae3caaf4 927w"
+          type="image/png"
+        />
+        <!---->
+         
+        <img
+          alt="Master Yoda looking at you; Overlay Text says 'Use Google, You Should'"
+          class="carousel-item mx-auto w-6/12 object-contain"
+          height="1080"
+          src="/@imagetools/e94e957016061f4ad35eea4fc5dd0f7eae3caaf4"
+          width="927"
+        />
+      </picture>
+      <!---->
+    </div>
+  </div>
+  
+</div>
+`;
