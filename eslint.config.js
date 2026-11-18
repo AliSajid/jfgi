@@ -32,6 +32,6 @@ export default [
     }
   },
   {
-    ignores: ['build/', '.svelte-kit/', 'dist/', 'public/', '.vercel/']
+    ignores: ['build/', '.svelte-kit/', 'dist/', 'public/', '.vercel/', 'coverage/']
   }
 ];

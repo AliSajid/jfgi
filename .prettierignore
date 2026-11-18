@@ -5,3 +5,6 @@ yarn.lock
 
 # Ignore snapshots
 *.snap
+
+# Coverage output
+coverage/

@@ -37,6 +37,9 @@ ltex.*
 test-results/
 playwright-report/
 
+# Coverage output
+coverage/
+
 # Sentry Config File
 .env.sentry-build-plugin
 
