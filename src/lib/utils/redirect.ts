@@ -5,22 +5,36 @@
 import type { URL } from 'url';
 
 /**
+ * Resolves the redirect target path for a legacy search query.
+ *
+ * @param url - The URL object from the request.
+ * @returns The encoded path to redirect to, or null if no query is present.
+ */
+export function resolveQueryRedirect(url: URL): string | null {
+  const query = url.searchParams.get('query') || url.searchParams.get('q');
+
+  if (!query) {
+    return null;
+  }
+
+  return `/${encodeURIComponent(query)}`;
+}
+
+/**
  * Handles redirection for legacy search routes.
  *
  * @param url - The URL object from the request.
  * @returns A Response object for redirection, or null if no redirect is needed.
  */
 export function handleSearchRedirect(url: URL): Response | null {
-  const query = url.searchParams.get('query') || url.searchParams.get('q');
+  const target = resolveQueryRedirect(url);
 
-  if (query) {
-    console.info(`Query Parameter: ${query}`);
-    console.info(`Redirecting to: /${encodeURIComponent(query)}`);
-    // Redirect to the new format: /query/<query>
+  if (target) {
+    console.info(`Redirecting to: ${target}`);
     return new Response(null, {
       status: 301, // Permanent redirect
       headers: {
-        Location: `/${encodeURIComponent(query)}`
+        Location: target
       }
     });
   }
