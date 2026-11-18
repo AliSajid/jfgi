@@ -26,6 +26,7 @@ repos:
     hooks:
       - id: prettier
         args: [--config, .prettierrc, --write] # edit files in-place
+        exclude: \.svelte$
         additional_dependencies:
           - prettier
           - prettier-plugin-svelte
