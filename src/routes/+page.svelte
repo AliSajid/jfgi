@@ -5,7 +5,12 @@ SPDX-License-Identifier: MIT
 -->
 
 <script lang="ts">
+  import { browser } from '$app/environment';
+  import { page } from '$app/stores';
+  import { goto } from '$app/navigation';
+  import { resolve } from '$app/paths';
   import { Reprimand } from '$lib/components';
+  import { resolveQueryRedirect } from '$lib/utils/redirect';
   import type { PageData } from './$types';
 
   interface Props {
@@ -15,6 +20,16 @@ SPDX-License-Identifier: MIT
   let { data }: Props = $props();
 
   const siteName = data.siteName;
+
+  $effect(() => {
+    if (!browser) return;
+
+    const target = resolveQueryRedirect($page.url);
+
+    if (target) {
+      goto(resolve(target as `/${string}`));
+    }
+  });
 </script>
 
 <svelte:head>
