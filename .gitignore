@@ -36,6 +36,7 @@ ltex.*
 # Ignore the test results directory from playwright
 test-results/
 playwright-report/
+tests/e2e/visual.test.ts-snapshots/
 
 # Coverage output
 coverage/
