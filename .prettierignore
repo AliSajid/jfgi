@@ -8,3 +8,6 @@ yarn.lock
 
 # Coverage output
 coverage/
+
+# SvelteKit template (contains %sveltekit.*% placeholders Prettier can't parse)
+src/app.html
