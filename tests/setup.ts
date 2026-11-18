@@ -1,4 +1,4 @@
-// Extend Jest matchers for better DOM assertions
+// Register DOM matchers for Vitest
 import '@testing-library/jest-dom/vitest';
 //import { cleanup } from '@testing-library/svelte/svelte5';
 //
