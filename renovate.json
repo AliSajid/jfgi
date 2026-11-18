@@ -16,6 +16,19 @@
       "automerge": true,
       "matchDepTypes": ["devDependencies"],
       "matchUpdateTypes": ["minor", "patch"]
+    },
+    {
+      "groupName": "eslint flat-config toolchain",
+      "groupSlug": "eslint-flat-config",
+      "matchManagers": ["npm", "pre-commit"],
+      "matchDepNames": [
+        "eslint",
+        "@eslint/js",
+        "eslint-config-prettier",
+        "eslint-plugin-svelte",
+        "globals",
+        "typescript-eslint"
+      ]
     }
   ],
   "lockFileMaintenance": {
