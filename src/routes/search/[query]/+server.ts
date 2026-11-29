@@ -5,7 +5,7 @@
 import type { RequestHandler } from '@sveltejs/kit';
 
 export const GET: RequestHandler = ({ url }) => {
-  const query = url.pathname.slice(8);
+  const query = url.pathname.slice(8).replace(/\+/g, ' ');
 
   return new Response(null, {
     status: 301, // Permanent redirect
