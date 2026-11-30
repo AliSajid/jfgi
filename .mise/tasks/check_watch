@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE alias=["check:watch"]
+set -euo pipefail
+exec pnpm exec svelte-check --tsconfig ./tsconfig.json --watch "$@"
