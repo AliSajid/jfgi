@@ -42,7 +42,7 @@ const config: PlaywrightTestConfig = {
     }
   ],
   webServer: {
-    command: 'pnpm run build && pnpm run preview',
+    command: 'mise run build && mise run preview',
     port: 4173,
     reuseExistingServer: !process.env.CI,
     timeout: 120 * 1000
