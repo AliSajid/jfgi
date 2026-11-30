@@ -21,20 +21,20 @@ tests/e2e/
 ### All E2E Tests
 
 ```bash
-pnpm run test:e2e
+mise run test:e2e
 ```
 
 ### Specific Test Categories
 
 ```bash
 # Run in headed mode (see browser)
-pnpm run test:e2e:headed
+mise run test:e2e:headed
 
 # Debug mode (step through tests)
-pnpm run test:e2e:debug
+mise run test:e2e:debug
 
 # Interactive UI mode
-pnpm run test:e2e:ui
+mise run test:e2e:ui
 
 # Run specific test file
 npx playwright test homepage.test.ts
@@ -47,7 +47,7 @@ npx playwright test -g "displays the correct page title"
 
 ```bash
 # Show HTML report
-pnpm run test:e2e:report
+mise run test:e2e:report
 ```
 
 ## Test Categories
@@ -135,7 +135,7 @@ The tests are configured in `playwright.config.ts`:
 
 ### Debugging
 
-1. **Use Headed Mode**: `pnpm run test:e2e:headed`
+1. **Use Headed Mode**: `mise run test:e2e:headed`
 2. **Debug Specific Tests**: `npx playwright test --debug -g "test name"`
 3. **Screenshots**: Automatically captured on failure
 4. **Use `page.pause()`**: Add breakpoints in tests
@@ -152,10 +152,10 @@ For CI environments:
 
 ```bash
 # Run all tests (unit + e2e)
-pnpm run test:ci
+mise run test:ci
 
 # E2E only
-pnpm run test:e2e
+mise run test:e2e
 ```
 
 The configuration automatically:
