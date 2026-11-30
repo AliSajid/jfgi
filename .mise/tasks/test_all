@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE alias=["test:all"]
+set -euo pipefail
+mise run test_unit && mise run test_e2e "$@"

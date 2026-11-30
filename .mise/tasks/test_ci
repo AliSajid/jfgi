@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE alias=["test:ci"]
+set -euo pipefail
+pnpm exec vitest run && pnpm exec playwright test "$@"
