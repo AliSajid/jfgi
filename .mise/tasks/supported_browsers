@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+echo "export default $(pnpm exec browserslist-useragent-regexp --allowHigherVersions);" > src/lib/utils/supportedBrowsers.ts
