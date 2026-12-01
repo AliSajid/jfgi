@@ -13,6 +13,7 @@ Thank you for considering contributing to this ridiculous yet oddly useful proje
 - **Code Style**: We use TypeScript and follow standard conventions enforced by `eslint` and `prettier`. You don't have to guess—just let our tools do the nagging.
 - **Pre-Commit Hooks**: Messy code? Not on our watch. Pre-commit hooks will format your code before you even get the chance to embarrass yourself.
 - **Continuous Integration**: Your code will be tested, linted, and possibly judged by a robotic overlord (GitHub Actions).
+- **Toolchain**: We use [mise](https://mise.jdx.dev) to pin Node 22 and pnpm 10.18.1, and to run every task. Install it once and it keeps your environment from drifting.
 
 ## What We're Looking For
 
@@ -32,22 +33,33 @@ Thank you for considering contributing to this ridiculous yet oddly useful proje
 
 1. **Install Dependencies**:
 
-```bash
-# We use pnpm for dependency management
+    ```bash
+    # We use mise to pin Node 22 + pnpm 10.18.1. Install it once:
+    #   https://mise.jdx.dev
 
-pnpm i
+    # Fetch the pinned toolchain, then the project dependencies:
+    mise install
+    pnpm install
 
-```
+    # `svelte-kit sync` no longer runs automatically on install,
+    # so generate the generated config by hand:
+    mise run prepare
+    ```
 
 1. **Do Your Thing**: Code, test, and laugh at your own jokes.
 
+    ```bash
+    # Spin up the dev server:
+    mise run dev
+    ```
+
 1. **Run Tests**:
 
-```bash
-# Add tests for your addition as well
+    ```bash
+    # Add tests for your addition as well
 
-pnpm test
-```
+    mise run test
+    ```
 
 1. **Open a Pull Request**: Explain your changes, keep it brief, and throw in a meme if you're feeling sassy.
 
