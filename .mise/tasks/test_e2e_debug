@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE alias=["test:e2e:debug"]
+set -euo pipefail
+exec pnpm exec playwright test --debug "$@"

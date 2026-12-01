@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE alias=["test:e2e:ui"]
+set -euo pipefail
+exec pnpm exec playwright test --ui "$@"

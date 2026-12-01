@@ -26,6 +26,7 @@ repos:
     hooks:
       - id: prettier
         args: [--config, .prettierrc, --write] # edit files in-place
+        exclude: \.svelte$
         additional_dependencies:
           - prettier
           - prettier-plugin-svelte
@@ -55,12 +56,14 @@ repos:
         types: [file]
         files: \.(svelte|js|ts)$
         additional_dependencies:
-          - eslint
-          - svelte
-          - typescript
-          - eslint-plugin-svelte3
-          - '@typescript-eslint/eslint-plugin'
-          - '@typescript-eslint/parser'
+          - eslint@9.37.0
+          - '@eslint/js@9.37.0'
+          - eslint-config-prettier@10.1.8
+          - eslint-plugin-svelte@3.12.4
+          - globals@16.4.0
+          - svelte@5.40.1
+          - typescript@5.9.3
+          - typescript-eslint@8.46.1
   - repo: https://github.com/compilerla/conventional-pre-commit
     rev: v4.3.0
     hooks:

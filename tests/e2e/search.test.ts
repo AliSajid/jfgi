@@ -168,4 +168,11 @@ test.describe('Search Redirects', () => {
     // Should redirect properly
     expect(response?.status()).toBe(301);
   });
+
+  test('redirects ?q=JDBC to /JDBC', async ({ page }) => {
+    await page.goto('/?q=JDBC');
+
+    await page.waitForURL(/\/JDBC/);
+    expect(page.url()).toContain('/JDBC');
+  });
 });

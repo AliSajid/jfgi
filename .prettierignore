@@ -5,3 +5,9 @@ yarn.lock
 
 # Ignore snapshots
 *.snap
+
+# Coverage output
+coverage/
+
+# SvelteKit template (contains %sveltekit.*% placeholders Prettier can't parse)
+src/app.html

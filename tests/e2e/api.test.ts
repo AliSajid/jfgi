@@ -2,7 +2,7 @@
 //
 // SPDX-License-Identifier: MIT
 
-import { test, expect } from '@playwright/test';
+import { test, expect, type Response } from '@playwright/test';
 
 test.describe('API Endpoints', () => {
   test('sitemap.xml returns valid XML', async ({ request }) => {
@@ -155,7 +155,7 @@ test.describe('Performance', () => {
     await page.waitForLoadState('networkidle');
 
     // Check that optimized image formats are being served
-    const responses: any[] = [];
+    const responses: Response[] = [];
     page.on('response', (response) => responses.push(response));
 
     await page.reload();

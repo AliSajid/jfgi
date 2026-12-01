@@ -13,8 +13,7 @@ tests/e2e/
 ├── search.test.ts         # Search functionality tests
 ├── api.test.ts           # API endpoint tests
 ├── accessibility.test.ts  # Accessibility compliance tests
-├── visual.test.ts        # Visual regression tests
-└── legacy.test.ts        # Legacy test (to be updated)
+└── visual.test.ts        # Visual regression tests
 ```
 
 ## Running Tests
@@ -22,20 +21,20 @@ tests/e2e/
 ### All E2E Tests
 
 ```bash
-npm run test:e2e
+mise run test:e2e
 ```
 
 ### Specific Test Categories
 
 ```bash
 # Run in headed mode (see browser)
-npm run test:e2e:headed
+mise run test:e2e:headed
 
 # Debug mode (step through tests)
-npm run test:e2e:debug
+mise run test:e2e:debug
 
 # Interactive UI mode
-npm run test:e2e:ui
+mise run test:e2e:ui
 
 # Run specific test file
 npx playwright test homepage.test.ts
@@ -48,7 +47,7 @@ npx playwright test -g "displays the correct page title"
 
 ```bash
 # Show HTML report
-npm run test:e2e:report
+mise run test:e2e:report
 ```
 
 ## Test Categories
@@ -136,7 +135,7 @@ The tests are configured in `playwright.config.ts`:
 
 ### Debugging
 
-1. **Use Headed Mode**: `npm run test:e2e:headed`
+1. **Use Headed Mode**: `mise run test:e2e:headed`
 2. **Debug Specific Tests**: `npx playwright test --debug -g "test name"`
 3. **Screenshots**: Automatically captured on failure
 4. **Use `page.pause()`**: Add breakpoints in tests
@@ -153,10 +152,10 @@ For CI environments:
 
 ```bash
 # Run all tests (unit + e2e)
-npm run test:ci
+mise run test:ci
 
 # E2E only
-npm run test:e2e
+mise run test:e2e
 ```
 
 The configuration automatically:

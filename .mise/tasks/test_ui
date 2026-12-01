@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE alias=["test:ui"]
+set -euo pipefail
+exec pnpm exec vitest --ui "$@"
